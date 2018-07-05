@@ -55,4 +55,14 @@ __TODO (version 1.0):__
 - The creation, from scratch, of a __SubTree__ is not currently supported.
 - It must be decided how to expose the role of the Blackboard in the GUI. 
 - Visualization of the XML representation in a separate window?
+- Add a compact representation of PreConditions/Decorators similar to 
+[Unreal Engine](https://docs.unrealengine.com/en-us/Engine/AI/BehaviorTrees/QuickStart).
+
+# Overall Project
+
+__TODO:__ 
+
+- Much work is needed in terms of documentation, tutorials, learning material.
+- The BT approach must be battle-tested in many scenarios to find weak points in the usability/workflow. 
+
 
